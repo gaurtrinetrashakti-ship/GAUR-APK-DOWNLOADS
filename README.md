@@ -37,6 +37,12 @@ Welcome to the official Android application download repository of GAUR TRINETRA
 - Package ID: "com.gaur.cinex"
 - Download: "Download GAUR CINEX" (./GAUR-CINEX-release.apk)
 
+5. GAUR TEXTIFY
+
+- Release: Signed Release
+- Platform: Android
+- Download: "Download GAUR TEXTIFY" (./GAUR-TEXTIFY-release.apk)
+
 ---
 
 About
