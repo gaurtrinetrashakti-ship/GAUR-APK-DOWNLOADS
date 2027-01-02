@@ -23,6 +23,13 @@ Welcome to the official Android application download repository of GAUR TRINETRA
 - Platform: Android
 - Download: "View GAUR SLIDES Release" (../../releases)
 
+3. GAUR BEATX
+
+- Release: Signed Release
+- Platform: Android
+- Package ID: "com.gaur.beatx"
+- Download: "Download GAUR BEATX" (./GAUR-BEATX-release.apk)
+
 ---
 
 About
