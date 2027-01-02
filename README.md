@@ -30,6 +30,13 @@ Welcome to the official Android application download repository of GAUR TRINETRA
 - Package ID: "com.gaur.beatx"
 - Download: "Download GAUR BEATX" (./GAUR-BEATX-release.apk)
 
+4. GAUR CINEX
+
+- Release: Signed Release
+- Platform: Android
+- Package ID: "com.gaur.cinex"
+- Download: "Download GAUR CINEX" (./GAUR-CINEX-release.apk)
+
 ---
 
 About
